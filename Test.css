@@ -1,5 +1,5 @@
   .accordion {
-    max-width: 800px;
+    max-width: 1040px;
     margin: auto;
     font-family: Arial, sans-serif;
   }
@@ -49,4 +49,5 @@
   .accordion th {
     background-color: #eee;
   }
+
 
