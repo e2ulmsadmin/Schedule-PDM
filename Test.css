@@ -1,7 +1,16 @@
+/* Test.css */
+
+  .body1 {
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    width: 100%;
+  }
+  
   .accordion {
     max-width: 100%;
     margin: auto;
     font-family: Arial, sans-serif;
+    font-size: 1rem;
   }
 
   .accordion input[type="checkbox"] {
@@ -10,16 +19,19 @@
 
   .accordion label {
     display: block;
-    padding: 14px;
-    background: #f1f1f1;
+    padding: 25px;
+    background: #fff;
+    color: #8e7029;
     cursor: pointer;
     font-weight: bold;
-    border: 1px solid #ccc;
+    border: 2px solid #8e7029;
     margin-bottom: 5px;
+    font-size: 1.3rem;
   }
 
   .accordion label:hover {
-    background: #ddd;
+    background: #8e7029;
+    color: #FFFFFF;
   }
 
   .accordion .content {
@@ -49,6 +61,4 @@
   .accordion th {
     background-color: #eee;
   }
-
-
 
